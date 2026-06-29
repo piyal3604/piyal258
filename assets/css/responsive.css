@@ -1,0 +1,177 @@
+@media(max-width: 768px){
+   html,body{
+    width: 100%;
+    overflow-x: hidden;
+}
+.container{
+   
+
+    width: 100%;
+}
+#nav .menu,#nav .sign_up{
+    display: none;
+}
+#nav .mobile_menu{
+    
+display: block;
+
+}
+#nav{
+    padding: 15px;
+}
+#hero{
+    padding: 20px;
+}
+
+#hero img{
+    width: 100%;
+}
+#hero .content a{
+    color: var(--brand-primary);
+}
+#suscript .content a{
+    margin-left: 32%;
+}
+#hero.image{
+    display: inline-block;
+    width: 60%;
+  height: auto;
+  text-align: center;
+  padding: 0 20px;
+  
+}
+#hero .content{
+    width: 100%;
+}
+
+#hero .content h2{
+    font-size: 37px;
+
+}
+    #hero .image{
+        margin-top: 50px;
+        text-align: center;
+        padding-right: 5px;
+    }
+#hero .dot span{
+    display: none;
+}
+
+#community .card{
+    box-shadow: rgba(0, 0, 0, 0.02) 0px 3px 5px;
+    width: 95%;
+    margin: 10px;
+}
+/*-----------page4 unseen-----*/
+
+ #unseen .row .image{
+        
+      
+        width: 100%;margin-bottom: -1cm;
+      
+    }
+    #unseen .row .content{
+        width: 100%;
+    }
+    #unseen img{
+        height: 350px;
+    }
+
+
+
+    /*----------------page6 design---------------*/
+#design .container{
+    
+        margin-top: 1cm;
+        padding: 15px;
+        
+     }
+#design .content{
+width: 100%;
+
+}
+#design .image{
+  
+    width: 100%;
+}
+
+/*--------------page7 smith-----------*/
+#smith .image{
+                    width: 80%;
+                    margin: 10px;
+                    height: 400px;
+                    text-align: center;
+                }
+
+
+#smith .content{
+    width: 100%;
+}
+/*------------------marketing---------------*/
+
+#marketing .card{
+    width: 100%;
+    margin: 20px;
+}
+#marketing .row .card a{
+    
+
+}
+#suscript .container{
+    width: 100%;
+    padding: 20px;
+}
+
+#footer .container .row .content{
+    width: 100%;
+    text-align: center;
+}
+#footer .container .row .form{
+    width: 100%;
+    padding: 8%;
+}
+#footer .container .row .list{
+    display: flex;
+    padding:0 20%;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    
+}
+#footer .container .row .content .row{
+    text-align: center;
+    padding: 6% 0 0 30% ;
+
+}
+#footer .form{
+    display: block;
+    text-align: center;
+}
+/*--------------local-------------*/
+#local .content,#local .numbers{
+    width: 100%;
+}
+
+#local .num_row{
+    width: 50%;
+    gap: 20px;
+}
+
+
+
+
+
+/*-------client-------*/
+#client .image{
+    padding: 5%;
+   width: 100%;
+   display: flex;
+   flex-wrap: wrap;
+}
+#client img{
+    width: 25%;
+    padding: 3%;
+}
+
+
+}
